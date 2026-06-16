@@ -1,0 +1,6 @@
+{
+  "name": "Daan Bosscha - Reflectie Portfolio",
+  "description": "Persoonlijke reflectie-website en online portfolio van Daan Bosscha, eerstejaars student Commerciële Economie aan de Hogeschool van Amsterdam (HvA).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
